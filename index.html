@@ -1,0 +1,343 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DAK Distribuidora</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background:#f4f4f4;
+    color:#333;
+}
+
+header{
+    background:linear-gradient(to right,#000,#b30000);
+    color:white;
+    text-align:center;
+    padding:80px 20px;
+}
+
+header h1{
+    font-size:3rem;
+    margin-bottom:10px;
+}
+
+header p{
+    font-size:1.2rem;
+}
+
+nav{
+    background:#111;
+    padding:15px;
+    text-align:center;
+    position:sticky;
+    top:0;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    margin:0 15px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#ff4d4d;
+}
+
+section{
+    padding:60px 10%;
+}
+
+h2{
+    color:#b30000;
+    margin-bottom:20px;
+    border-left:5px solid #b30000;
+    padding-left:10px;
+}
+
+.card{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 3px 10px rgba(0,0,0,0.1);
+    margin-bottom:20px;
+}
+
+.grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.team{
+    text-align:center;
+}
+
+.team h3{
+    color:#b30000;
+    margin-bottom:10px;
+}
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    margin-top:20px;
+}
+
+table th{
+    background:#b30000;
+    color:white;
+}
+
+table th,
+table td{
+    border:1px solid #ddd;
+    padding:12px;
+    text-align:center;
+}
+
+.pitch{
+    background:#b30000;
+    color:white;
+    padding:30px;
+    border-radius:10px;
+    line-height:1.8;
+}
+
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:30px;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    background:#ff0000;
+    color:white;
+    padding:12px 25px;
+    text-decoration:none;
+    border-radius:5px;
+    font-weight:bold;
+}
+
+.btn:hover{
+    background:#cc0000;
+}
+
+@media(max-width:768px){
+    header h1{
+        font-size:2rem;
+    }
+
+    nav a{
+        display:block;
+        margin:10px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>DAK Distribuidora</h1>
+    <p>Abriu, pediu, chegou.</p>
+    <a href="#contato" class="btn">Fale Conosco</a>
+</header>
+
+<nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#produtos">Produtos</a>
+    <a href="#publico">Clientes</a>
+    <a href="#equipe">Equipe</a>
+    <a href="#financeiro">Finanças</a>
+    <a href="#pitch">Pitch</a>
+</nav>
+
+<section id="sobre">
+    <h2>Sobre o Negócio</h2>
+
+    <div class="card">
+        <p>
+            A DAK Distribuidora é especializada na venda e entrega rápida de bebidas.
+            Trabalhamos com refrigerantes, águas, energéticos, isotônicos e sucos,
+            atendendo consumidores, comércios e organizadores de eventos.
+        </p>
+    </div>
+
+    <div class="card">
+        <h3>Nosso Diferencial</h3>
+        <p>
+            Unimos os preços competitivos dos atacadistas com a velocidade dos
+            aplicativos de entrega, oferecendo atendimento humanizado e logística própria.
+        </p>
+    </div>
+</section>
+
+<section id="produtos">
+    <h2>Produtos</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>🥤 Refrigerantes</h3>
+            <p>Diversas marcas e tamanhos.</p>
+        </div>
+
+        <div class="card">
+            <h3>💧 Águas</h3>
+            <p>Minerais e aromatizadas.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚡ Energéticos</h3>
+            <p>Produtos para alta demanda.</p>
+        </div>
+
+        <div class="card">
+            <h3>🍊 Sucos</h3>
+            <p>Sabores variados e prontos para consumo.</p>
+        </div>
+    </div>
+</section>
+
+<section id="publico">
+    <h2>Público-Alvo</h2>
+
+    <div class="grid">
+        <div class="card">
+            <h3>B2B - Empresas</h3>
+            <ul>
+                <li>Mercados</li>
+                <li>Lanchonetes</li>
+                <li>Restaurantes</li>
+                <li>Bares</li>
+                <li>Eventos</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h3>B2C - Consumidores</h3>
+            <ul>
+                <li>Aniversários</li>
+                <li>Churrascos</li>
+                <li>Festas familiares</li>
+                <li>Compras em quantidade</li>
+            </ul>
+        </div>
+    </div>
+</section>
+
+<section id="equipe">
+    <h2>Nossa Equipe</h2>
+
+    <div class="grid">
+
+        <div class="card team">
+            <h3>Ana</h3>
+            <p>Atendimento e Pós-venda</p>
+        </div>
+
+        <div class="card team">
+            <h3>David</h3>
+            <p>Financeiro e Compras</p>
+        </div>
+
+        <div class="card team">
+            <h3>Kaik</h3>
+            <p>Marketing e Divulgação</p>
+        </div>
+
+    </div>
+</section>
+
+<section id="financeiro">
+    <h2>Investimento Inicial</h2>
+
+    <table>
+        <tr>
+            <th>Item</th>
+            <th>Valor</th>
+        </tr>
+
+        <tr>
+            <td>Estoque Inicial</td>
+            <td>R$ 15.000</td>
+        </tr>
+
+        <tr>
+            <td>Divulgação</td>
+            <td>R$ 1.500</td>
+        </tr>
+
+        <tr>
+            <td>Equipamentos</td>
+            <td>R$ 8.000</td>
+        </tr>
+
+        <tr>
+            <td>Transporte</td>
+            <td>R$ 3.500</td>
+        </tr>
+
+        <tr>
+            <td>Capital de Giro</td>
+            <td>R$ 2.000</td>
+        </tr>
+
+        <tr>
+            <th>Total</th>
+            <th>R$ 30.000</th>
+        </tr>
+    </table>
+</section>
+
+<section id="pitch">
+    <h2>Pitch de Apresentação</h2>
+
+    <div class="pitch">
+        Boa noite! Nós somos a DAK Distribuidora, fundada por David, Ana e Kaik.
+        Somos a solução definitiva para a falta de agilidade e os preços abusivos
+        no mercado de bebidas.
+
+        Centralizamos variedade de refrigerantes, águas e energéticos com preço
+        de atacado e logística expressa focada na urgência do cliente.
+
+        Seja para o seu comércio não ficar sem estoque ou para a sua festa não parar,
+        nós entregamos economia e rapidez num piscar de olhos.
+
+        <br><br>
+
+        <strong>DAK Distribuidora – Abriu, pediu, chegou.</strong>
+    </div>
+</section>
+
+<section id="contato">
+    <h2>Contato</h2>
+
+    <div class="card">
+        <p><strong>WhatsApp:</strong> (XX) XXXXX-XXXX</p>
+        <p><strong>Instagram:</strong> @dakdistribuidora</p>
+        <p><strong>E-mail:</strong> contato@dakdistribuidora.com</p>
+    </div>
+</section>
+
+<footer>
+    <p>DAK Distribuidora © 2026</p>
+    <p>Projeto Escolar - Plano de Negócios</p>
+</footer>
+
+</body>
+</html>
+```
